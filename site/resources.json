@@ -1,0 +1,491 @@
+{
+  "updated_at": "2026-12-20",
+  "categories": [
+    {
+      "id": "nlp",
+      "title_fa": "پردازش متن فارسی (NLP)",
+      "title_en": "Persian NLP Toolkits",
+      "icon": "i-text",
+      "description_fa": "کتابخانه‌های متن‌باز پایتون برای نرمال‌سازی، توکن‌سازی، ریشه‌یابی و تحلیل متن فارسی."
+    },
+    {
+      "id": "models",
+      "title_fa": "مدل‌های زبانی و آزمایشگاه‌ها",
+      "title_en": "Persian Models & Labs",
+      "icon": "i-brain",
+      "description_fa": "مدل‌های متن‌باز فارسی (BERT، LLaMA، Mistral) و سازمان‌های فعال روی Hugging Face."
+    },
+    {
+      "id": "datasets",
+      "title_fa": "دیتاست‌ها و بنچمارک‌ها",
+      "title_en": "Datasets & Benchmarks",
+      "icon": "i-db",
+      "description_fa": "مجموعه‌داده‌های استاندارد پرسش‌وپاسخ، استنتاج متنی و ارزیابی درک زبان فارسی."
+    },
+    {
+      "id": "speech",
+      "title_fa": "گفتار و صوت فارسی",
+      "title_en": "Speech & Audio",
+      "icon": "i-wave",
+      "description_fa": "ابزارها و ربات‌های متن‌باز تبدیل گفتار به متن (ASR) و متن به گفتار (TTS) برای فارسی."
+    },
+    {
+      "id": "infra",
+      "title_fa": "ابزارهای توسعه‌دهندگان، فونت و زیرساخت",
+      "title_en": "Developer Tools, Fonts & Infra",
+      "icon": "i-wrench",
+      "description_fa": "درگاه API، تنظیم ابزارهای کدنویسی، قالب ربات، فونت استاندارد و ابزارهای تاریخ شمسی."
+    },
+    {
+      "id": "learn",
+      "title_fa": "فهرست‌ها، آموزش و منابع یادگیری",
+      "title_en": "Curated Lists & Learning",
+      "icon": "i-book",
+      "description_fa": "مجموعه‌فهرست‌های مرجع و مقاله‌های آموزشی فارسی برای ساخت محصول با هوش مصنوعی."
+    }
+  ],
+  "resources": [
+    {
+      "name": "Hazm",
+      "url": "https://github.com/roshan-research/hazm",
+      "category": "nlp",
+      "desc_fa": "محبوب‌ترین کتابخانه پایتون برای پردازش متن فارسی: نرمال‌سازی، توکن‌سازی، ریشه‌یابی و برچسب‌گذاری.",
+      "desc_en": "Most popular Python toolkit for Persian NLP: normalization, tokenization, lemmatization, and POS tagging.",
+      "tags": [
+        "python",
+        "nlp",
+        "roshan"
+      ],
+      "type": "library",
+      "icon": "python"
+    },
+    {
+      "name": "Hezar",
+      "url": "https://github.com/hezarai/hezar",
+      "category": "nlp",
+      "desc_fa": "کتابخانه همه‌کاره هوش مصنوعی فارسی (NLP، بینایی ماشین، OCR و گفتار) یکپارچه با Hugging Face.",
+      "desc_en": "All-in-one AI library for Persian supporting NLP, vision, OCR, and speech tasks.",
+      "tags": [
+        "python",
+        "pytorch",
+        "ocr",
+        "nlp"
+      ],
+      "type": "library",
+      "icon": "python"
+    },
+    {
+      "name": "DadmaTools",
+      "url": "https://github.com/Dadmatech/DadmaTools",
+      "category": "nlp",
+      "desc_fa": "جعبه ابزار عصبی پردازش زبان فارسی توسعه داده شده توسط دادماتک (بر پایه مدل‌های ParsBERT و spaCy).",
+      "desc_en": "Neural Persian NLP pipeline developed by Dadmatech.",
+      "tags": [
+        "python",
+        "nlp",
+        "spacy"
+      ],
+      "type": "library",
+      "icon": "python"
+    },
+    {
+      "name": "Parsivar",
+      "url": "https://github.com/ICTRC/Parsivar",
+      "category": "nlp",
+      "desc_fa": "مجموعه ابزار پردازش زبان فارسی برای پیش‌پردازش، توکن‌سازی و تحلیل صرفی.",
+      "desc_en": "Rule-based and statistical Persian language processing toolkit.",
+      "tags": [
+        "python",
+        "nlp",
+        "morphology"
+      ],
+      "type": "library",
+      "icon": "python"
+    },
+    {
+      "name": "Shekar",
+      "url": "https://github.com/amirivojdan/shekar",
+      "category": "nlp",
+      "desc_fa": "کتابخانه مدرن و ماژولار پایتون برای ساده‌سازی پردازش متن فارسی در اپلیکیشن‌های جدید.",
+      "desc_en": "Modern, modular Python toolkit simplifying Persian NLP for applications.",
+      "tags": [
+        "python",
+        "nlp",
+        "modern"
+      ],
+      "type": "library",
+      "icon": "python"
+    },
+    {
+      "name": "ParsBERT",
+      "url": "https://github.com/hooshvare/parsbert",
+      "category": "models",
+      "desc_fa": "مدل تک‌زبانه BERT پیش‌آموزش‌دیده روی حجم گسترده‌ای از متون فارسی برای طبقه‌بندی، احساسات و NER.",
+      "desc_en": "Transformer-based monolingual BERT model for Persian language understanding.",
+      "tags": [
+        "bert",
+        "transformers",
+        "huggingface"
+      ],
+      "type": "model",
+      "icon": "brain"
+    },
+    {
+      "name": "Dorna-Llama3-8B-Instruct",
+      "url": "https://huggingface.co/PartAI/Dorna-Llama3-8B-Instruct",
+      "category": "models",
+      "desc_fa": "مدل زبانی بزرگ فارسی پارت (بر پایه Llama 3) بهینه‌سازی‌شده برای دستورپذیری فارسی.",
+      "desc_en": "Persian instruction-tuned LLM by PartAI built on Llama 3 8B.",
+      "tags": [
+        "llm",
+        "llama",
+        "partai"
+      ],
+      "type": "model",
+      "icon": "brain"
+    },
+    {
+      "name": "Dorna2-Llama3.1-8B-Instruct",
+      "url": "https://huggingface.co/PartAI/Dorna2-Llama3.1-8B-Instruct",
+      "category": "models",
+      "desc_fa": "نسل دوم مدل فارسی درنا بر پایه Llama 3.1 8B با عملکرد بهتر در درک و تولید متن فارسی.",
+      "desc_en": "Second-generation Dorna Persian LLM based on Llama 3.1 8B.",
+      "tags": [
+        "llm",
+        "llama3.1",
+        "partai"
+      ],
+      "type": "model",
+      "icon": "brain"
+    },
+    {
+      "name": "Maral-7B-alpha-1",
+      "url": "https://huggingface.co/MaralGPT/Maral-7B-alpha-1",
+      "category": "models",
+      "desc_fa": "مدل زبانی متن‌باز فارسی بر پایه Mistral 7B همراه با مخزن پروژه maralgpt.",
+      "desc_en": "Open-source Persian fine-tune based on Mistral 7B.",
+      "tags": [
+        "llm",
+        "mistral",
+        "open-weights"
+      ],
+      "type": "model",
+      "icon": "brain"
+    },
+    {
+      "name": "HooshvareLab (Hugging Face)",
+      "url": "https://huggingface.co/HooshvareLab",
+      "category": "models",
+      "desc_fa": "مجموعه مدل‌ها و چک‌پوینت‌های فارسی آزمایشگاه هوشواره شامل ParsBERT و نسخه‌های سبک‌تر.",
+      "desc_en": "Hooshvare Research Lab's Persian model collection on Hugging Face.",
+      "tags": [
+        "huggingface",
+        "organization",
+        "bert"
+      ],
+      "type": "hub",
+      "icon": "cube"
+    },
+    {
+      "name": "PartAI (Hugging Face)",
+      "url": "https://huggingface.co/PartAI",
+      "category": "models",
+      "desc_fa": "پروفایل مرکز هوش مصنوعی پارت روی Hugging Face؛ منتشرکننده مدل‌های درنا و ابزارهای ارزیابی.",
+      "desc_en": "PartAI organization hosting Persian LLMs, encoders, and evaluation spaces.",
+      "tags": [
+        "huggingface",
+        "organization",
+        "llm"
+      ],
+      "type": "hub",
+      "icon": "cube"
+    },
+    {
+      "name": "ViraIntelligentDataMining",
+      "url": "https://huggingface.co/ViraIntelligentDataMining",
+      "category": "models",
+      "desc_fa": "سازمان تحقیقاتی منتشرکننده مدل‌های فارسی مانند PersianLLaMA و AriaBERT روی Hugging Face.",
+      "desc_en": "Research hub hosting PersianLLaMA, AriaBERT, and related checkpoints.",
+      "tags": [
+        "huggingface",
+        "organization",
+        "llm"
+      ],
+      "type": "hub",
+      "icon": "cube"
+    },
+    {
+      "name": "ParsiNLU",
+      "url": "https://github.com/persiannlp/parsinlu",
+      "category": "datasets",
+      "desc_fa": "مجموعه جامع وظایف و بنچمارک‌های سطح بالای درک زبان فارسی (خواندن، ترجمه، تحلیل احساسات و استنتاج).",
+      "desc_en": "Comprehensive benchmark suite for high-level Persian NLP understanding tasks.",
+      "tags": [
+        "benchmark",
+        "dataset",
+        "nlu"
+      ],
+      "type": "dataset",
+      "icon": "db"
+    },
+    {
+      "name": "PersianQA",
+      "url": "https://github.com/sajjjadayobi/PersianQA",
+      "category": "datasets",
+      "desc_fa": "دیتاست پرسش‌وپاسخ و درک مطلب فارسی بر پایه ویکی‌پدیای فارسی همراه با مدل‌های مرجع.",
+      "desc_en": "Crowd-sourced Persian reading comprehension and QA dataset based on Persian Wikipedia.",
+      "tags": [
+        "dataset",
+        "qa",
+        "wikipedia"
+      ],
+      "type": "dataset",
+      "icon": "db"
+    },
+    {
+      "name": "FarsTail",
+      "url": "https://github.com/dml-qom/FarsTail",
+      "category": "datasets",
+      "desc_fa": "دیتاست بزرگ‌مقیاس فارسی برای استنتاج زبان طبیعی (NLI) و تشخیص رابطه‌های متنی.",
+      "desc_en": "Large-scale Persian natural language inference (NLI) dataset.",
+      "tags": [
+        "dataset",
+        "nli",
+        "inference"
+      ],
+      "type": "dataset",
+      "icon": "db"
+    },
+    {
+      "name": "persiannlp (Hugging Face)",
+      "url": "https://huggingface.co/persiannlp",
+      "category": "datasets",
+      "desc_fa": "مخزن مدل‌ها و مجموعه‌داده‌های مرتبط با بنچمارک ParsiNLU روی Hugging Face.",
+      "desc_en": "Hugging Face hub for ParsiNLU datasets and baseline models.",
+      "tags": [
+        "huggingface",
+        "dataset",
+        "benchmark"
+      ],
+      "type": "hub",
+      "icon": "db"
+    },
+    {
+      "name": "persian-tts-bot",
+      "url": "https://github.com/Soebb/persian-tts-bot",
+      "category": "speech",
+      "desc_fa": "ربات تلگرام متن‌باز برای تبدیل گفتار فارسی به متن (ASR) و متن به گفتار (TTS).",
+      "desc_en": "Open-source Telegram bot combining Persian ASR and text-to-speech.",
+      "tags": [
+        "tts",
+        "asr",
+        "telegram",
+        "speech"
+      ],
+      "type": "project",
+      "icon": "wave"
+    },
+    {
+      "name": "Hezar (Hugging Face Hub)",
+      "url": "https://huggingface.co/hezarai",
+      "category": "speech",
+      "desc_fa": "مدل‌های آماده فارسی برای OCR، تشخیص گفتار و پردازش متن در پلتفرم Hugging Face.",
+      "desc_en": "Pre-trained Persian OCR, speech recognition, and NLP models on Hugging Face.",
+      "tags": [
+        "ocr",
+        "speech",
+        "huggingface"
+      ],
+      "type": "hub",
+      "icon": "wave"
+    },
+    {
+      "name": "ایران روتر (IranRouter)",
+      "url": "https://iranrouter.com/fa?utm_source=github&utm_medium=referral&utm_campaign=evergreen-awesome-ai-iran&utm_content=resource-site",
+      "category": "infra",
+      "desc_fa": "درگاه رسمی API هوش مصنوعی در ایران: دسترسی به بیش از ۵۷۰ مدل (GPT، Claude، Gemini، DeepSeek) با یک کلید ir- و پرداخت ریالی.",
+      "desc_en": "Official AI API gateway for Iran with OpenAI-compatible endpoints, 570+ models, one ir- key, and Rial billing.",
+      "tags": [
+        "api",
+        "gateway",
+        "iranrouter",
+        "openai-compatible"
+      ],
+      "type": "service",
+      "icon": "iranrouter"
+    },
+    {
+      "name": "IranRouter/ai-coding-setup",
+      "url": "https://github.com/IranRouter/ai-coding-setup",
+      "category": "infra",
+      "desc_fa": "فایل‌های تنظیم آماده، ابزار بررسی آفلاین و تولیدکننده مرورگری کانفیگ برای Claude Code، opencode، Codex، Continue، Cursor و Cline.",
+      "desc_en": "Ready-to-use configs, offline checker, and browser generator for popular AI coding tools.",
+      "tags": [
+        "cursor",
+        "claude-code",
+        "opencode",
+        "codex"
+      ],
+      "type": "project",
+      "icon": "wrench"
+    },
+    {
+      "name": "IranRouter/telegram-ai-bot-template",
+      "url": "https://github.com/IranRouter/telegram-ai-bot-template",
+      "category": "infra",
+      "desc_fa": "قالب ربات دستیار اتوماتیک تلگرام بدون وابستگی خارجی با حافظه SQLite، سوییچ مدل، شخصیت‌ها و Docker امن.",
+      "desc_en": "Zero-dependency, hardened Telegram AI assistant template with SQLite memory, personas, budgets, and Docker.",
+      "tags": [
+        "telegram",
+        "bot",
+        "python",
+        "docker"
+      ],
+      "type": "project",
+      "icon": "telegram"
+    },
+    {
+      "name": "IranRouter/examples",
+      "url": "https://github.com/IranRouter/examples",
+      "category": "infra",
+      "desc_fa": "نمونه‌کدهای رسمی اتصال به API ایران روتر در Python، Node.js و Go همراه با استریم SSE و Function Calling.",
+      "desc_en": "Official API examples in Python, Node.js, and Go with streaming, tool calling, and offline CI tests.",
+      "tags": [
+        "python",
+        "node",
+        "go",
+        "api"
+      ],
+      "type": "project",
+      "icon": "code"
+    },
+    {
+      "name": "IranRouter/models.dev",
+      "url": "https://github.com/IranRouter/models.dev",
+      "category": "infra",
+      "desc_fa": "پایگاه داده متن‌باز و ساختاریافته مشخصات مدل‌های هوش مصنوعی.",
+      "desc_en": "Open-source structured database of AI models.",
+      "tags": [
+        "models",
+        "catalog",
+        "open-source"
+      ],
+      "type": "data",
+      "icon": "cube"
+    },
+    {
+      "name": "Vazirmatn (وزیرمتن)",
+      "url": "https://github.com/rastikerdar/vazirmatn",
+      "category": "infra",
+      "desc_fa": "فونت متن‌باز و استاندارد فارسی/عربی (Variable و Webfont) مناسب رابط کاربری محصولات و ابزارهای هوش مصنوعی.",
+      "desc_en": "Open-source Persian/Arabic typeface ideal for RTL AI products and documentation.",
+      "tags": [
+        "font",
+        "rtl",
+        "persian",
+        "ui"
+      ],
+      "type": "resource",
+      "icon": "text"
+    },
+    {
+      "name": "persiantools",
+      "url": "https://github.com/majiidd/persiantools",
+      "category": "infra",
+      "desc_fa": "ابزار پایتون برای تبدیل تاریخ شمسی (جلالی)، ارقام فارسی و کاراکترهای فارسی در پایپلاین‌های هوش مصنوعی.",
+      "desc_en": "Python utilities for Jalali dates, Persian digits, and character normalization.",
+      "tags": [
+        "python",
+        "jalali",
+        "digits"
+      ],
+      "type": "library",
+      "icon": "python"
+    },
+    {
+      "name": "jdatetime",
+      "url": "https://github.com/slashmili/jdatetime",
+      "category": "infra",
+      "desc_fa": "ماژول تقویم شمسی برای پایتون با API هم‌ساختار ماژول استاندارد datetime.",
+      "desc_en": "Jalali calendar binding for Python mirroring the standard datetime module.",
+      "tags": [
+        "python",
+        "calendar",
+        "jalali"
+      ],
+      "type": "library",
+      "icon": "python"
+    },
+    {
+      "name": "awesome-persian-nlp-ir",
+      "url": "https://github.com/mhbashari/awesome-persian-nlp-ir",
+      "category": "learn",
+      "desc_fa": "فهرست مرجع و پرستاره ابزارها، مقاله‌ها و منابع پردازش زبان طبیعی و بازیابی اطلاعات فارسی.",
+      "desc_en": "Well-known curated list of Persian NLP and IR tools, papers, and resources.",
+      "tags": [
+        "awesome",
+        "nlp",
+        "research"
+      ],
+      "type": "list",
+      "icon": "book"
+    },
+    {
+      "name": "Awesome-Persian-LLM",
+      "url": "https://github.com/MohammadHeydari/Awesome-Persian-LLM",
+      "category": "learn",
+      "desc_fa": "فهرست تخصصی مدل‌های زبانی بزرگ (LLM)، دیتاست‌ها و پژوهش‌های مرتبط با زبان فارسی.",
+      "desc_en": "Curated list of papers, datasets, and models for Persian Large Language Models.",
+      "tags": [
+        "awesome",
+        "llm",
+        "research"
+      ],
+      "type": "list",
+      "icon": "book"
+    },
+    {
+      "name": "مقالات آموزشی ایران روتر",
+      "url": "https://iranrouter.com/fa/learn?utm_source=github&utm_medium=referral&utm_campaign=evergreen-awesome-ai-iran&utm_content=resource-learn",
+      "category": "learn",
+      "desc_fa": "راهنماهای کاربردی فارسی درباره مفاهیم و اتصال ابزارها به API هوش مصنوعی.",
+      "desc_en": "Practical Persian guides on AI concepts and connecting developer tools.",
+      "tags": [
+        "persian",
+        "tutorial",
+        "iranrouter"
+      ],
+      "type": "guide",
+      "icon": "iranrouter"
+    },
+    {
+      "name": "بلاگ فنی ایران روتر",
+      "url": "https://iranrouter.com/fa/blog?utm_source=github&utm_medium=referral&utm_campaign=evergreen-awesome-ai-iran&utm_content=resource-blog",
+      "category": "learn",
+      "desc_fa": "مقاله‌های عمیق فارسی درباره Reasoning، Function Calling، Embedding، RAG و انتخاب مدل.",
+      "desc_en": "In-depth Persian articles on Reasoning, Function Calling, Embedding, and RAG.",
+      "tags": [
+        "blog",
+        "rag",
+        "embedding",
+        "function-calling"
+      ],
+      "type": "guide",
+      "icon": "iranrouter"
+    },
+    {
+      "name": "مستندات شروع سریع ایران روتر",
+      "url": "https://iranrouter.com/fa/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=evergreen-awesome-ai-iran&utm_content=resource-quickstart",
+      "category": "learn",
+      "desc_fa": "راهنمای رسمی گام‌به‌گام دریافت کلید ir- و ارسال اولین درخواست به مدل‌های جهانی.",
+      "desc_en": "Official step-by-step quickstart for obtaining an ir- key and making your first API call.",
+      "tags": [
+        "docs",
+        "quickstart",
+        "api"
+      ],
+      "type": "guide",
+      "icon": "iranrouter"
+    }
+  ]
+}

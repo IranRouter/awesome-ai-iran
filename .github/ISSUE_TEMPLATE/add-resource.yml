@@ -1,0 +1,46 @@
+name: Add Resource
+description: Suggest a verified Persian or Iranian AI open-source project, model, dataset, or guide.
+title: "[Resource]: "
+labels: ["new-resource"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Resource Name
+      placeholder: e.g. Hazm
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: HTTPS URL
+      placeholder: https://github.com/org/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - nlp (Persian NLP Toolkits)
+        - models (Persian Models & Labs)
+        - datasets (Datasets & Benchmarks)
+        - speech (Speech & Audio)
+        - infra (Developer Tools, Fonts & Infra)
+        - learn (Curated Lists & Learning)
+    validations:
+      required: true
+  - type: textarea
+    id: desc_fa
+    attributes:
+      label: Persian Description
+      placeholder: توضیح کوتاه و دقیق به فارسی (ایران روتر با فاصله معمولی)
+    validations:
+      required: true
+  - type: textarea
+    id: desc_en
+    attributes:
+      label: English Description
+      placeholder: Short, accurate English summary.
+    validations:
+      required: true

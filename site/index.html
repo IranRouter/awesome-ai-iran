@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; font-src 'self'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none';">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <title>Awesome AI Iran | فهرست جامع منابع هوش مصنوعی در ایران</title>
+  <meta name="description" content="فهرست جامع و قابل جست‌وجوی کتابخانه‌های NLP فارسی، مدل‌های زبانی، دیتاست‌ها، ابزارهای گفتار، فونت و زیرساخت هوش مصنوعی در ایران — نگهداری‌شده توسط ایران روتر.">
+  <link rel="canonical" href="https://iranrouter.github.io/awesome-ai-iran/">
+  <style>
+    @font-face {
+      font-family: "Vazirmatn";
+      src: url("./fonts/Vazirmatn-Variable.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --paper: #ffffff;
+      --card: #ffffff;
+      --card-alt: #f8f9fc;
+      --well: #f4f6fb;
+      --night: #101829;
+      --night-2: #202c42;
+      --ink: #151a26;
+      --ink-2: #465268;
+      --ink-3: #606b7d;
+      --line: #eaecf0;
+      --line-strong: #d2d7e0;
+      --brand: #27457f;
+      --brand-strong: #192e56;
+      --brand-tint: #eef3fb;
+      --brand-line: #dce6f7;
+      --copper: #c7682b;
+      --copper-hover: #af5922;
+      --copper-tint: #fff3e8;
+      --copper-ink: #8f4319;
+      --focus: #4c78c2;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --paper: #0d1424;
+        --card: #141d30;
+        --card-alt: #172034;
+        --well: rgba(255, 255, 255, 0.05);
+        --night: #080d18;
+        --night-2: #1a2438;
+        --ink: #eceef6;
+        --ink-2: #a9b2c6;
+        --ink-3: #8790a6;
+        --line: rgba(180, 195, 235, 0.14);
+        --line-strong: rgba(180, 195, 235, 0.28);
+        --brand: #8fb0ee;
+        --brand-strong: #b3cbf7;
+        --brand-tint: rgba(102, 140, 220, 0.14);
+        --brand-line: rgba(143, 176, 238, 0.26);
+        --copper: #d77a3c;
+        --copper-hover: #e1884d;
+        --copper-tint: rgba(240, 163, 94, 0.15);
+        --copper-ink: #f0a35e;
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --paper: #0d1424;
+      --card: #141d30;
+      --card-alt: #172034;
+      --well: rgba(255, 255, 255, 0.05);
+      --night: #080d18;
+      --night-2: #1a2438;
+      --ink: #eceef6;
+      --ink-2: #a9b2c6;
+      --ink-3: #8790a6;
+      --line: rgba(180, 195, 235, 0.14);
+      --line-strong: rgba(180, 195, 235, 0.28);
+      --brand: #8fb0ee;
+      --brand-strong: #b3cbf7;
+      --brand-tint: rgba(102, 140, 220, 0.14);
+      --brand-line: rgba(143, 176, 238, 0.26);
+      --copper: #d77a3c;
+      --copper-hover: #e1884d;
+      --copper-tint: rgba(240, 163, 94, 0.15);
+      --copper-ink: #f0a35e;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    ::selection { background: var(--brand-tint); color: var(--brand-strong); }
+
+    body {
+      margin: 0;
+      font-family: "Vazirmatn", -apple-system, BlinkMacSystemFont, Tahoma, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.75;
+      font-feature-settings: "tnum" 1;
+    }
+
+    button, input, select { font-family: inherit; }
+    a { color: var(--brand); text-underline-offset: 4px; }
+    :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+    .i {
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex: 0 0 auto;
+    }
+
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-in {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand-logo { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 800; font-size: 0.98rem; }
+    .brand-logo img { width: 28px; height: 28px; display: block; }
+    .nav-end { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .nav-link { color: var(--ink-2); text-decoration: none; font-size: 0.88rem; font-weight: 600; padding: 0 10px; }
+    .nav-link:hover { color: var(--brand); }
+    .sq-btn {
+      width: 38px; height: 38px;
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--card); color: var(--ink-2);
+      border: 1px solid var(--line-strong); cursor: pointer;
+    }
+    .sq-btn:hover { color: var(--ink); border-color: var(--ink); background: var(--well); }
+    .btn-cta {
+      height: 38px; padding: 0 15px;
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--copper); color: #fff;
+      text-decoration: none; font-size: 0.86rem; font-weight: 700;
+    }
+    .btn-cta:hover { background: var(--copper-hover); }
+
+    @media (max-width: 640px) { .nav-link.hide-sm { display: none; } }
+
+    /* Hero */
+    .hero {
+      padding: 48px 0 36px;
+      border-bottom: 1px solid var(--line);
+      background:
+        radial-gradient(ellipse 46% 80% at 8% 35%, var(--copper-tint) 0%, transparent 70%),
+        var(--paper);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+      gap: 32px;
+      align-items: center;
+    }
+    @media (max-width: 820px) { .hero-grid { grid-template-columns: 1fr; } }
+    .hero h1 { margin: 0 0 14px; font-size: clamp(1.85rem, 3.8vw, 2.75rem); font-weight: 800; line-height: 1.3; letter-spacing: -0.02em; }
+    .hero p { margin: 0 0 22px; color: var(--ink-2); font-size: 1rem; max-width: 60ch; }
+    .mark { background: var(--copper-tint); color: var(--copper-ink); padding: 2px 8px; font-weight: 600; }
+    .hero-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn-main {
+      min-height: 44px; padding: 0 18px;
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--night); color: #fff; text-decoration: none; font-weight: 700; font-size: 0.9rem;
+    }
+    .btn-main:hover { background: var(--night-2); }
+    .btn-soft {
+      min-height: 44px; padding: 0 18px;
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--well); color: var(--ink); border: 1px solid var(--line-strong);
+      text-decoration: none; font-weight: 700; font-size: 0.9rem;
+    }
+    .btn-soft:hover { background: var(--brand-tint); color: var(--brand-strong); }
+
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border: 1px solid var(--line);
+      background: var(--card);
+    }
+    .sum-cell {
+      padding: 18px 16px;
+      border-inline-end: 1px solid var(--line);
+      display: flex; flex-direction: column-reverse; gap: 2px;
+    }
+    .sum-cell:last-child { border-inline-end: 0; }
+    .sum-cell dt { font-size: 0.8rem; color: var(--ink-3); }
+    .sum-cell dd { margin: 0; font-size: 1.5rem; font-weight: 800; color: var(--brand); }
+
+    /* Toolbar */
+    main { padding: 36px 0 64px; }
+    .toolbar {
+      display: flex; align-items: stretch; justify-content: space-between; flex-wrap: wrap;
+      border: 1px solid var(--line); border-bottom: 0; background: var(--card-alt);
+    }
+    .tabs { display: flex; flex-wrap: wrap; }
+    .tab {
+      background: transparent; color: var(--ink-2);
+      border: 0; border-inline-end: 1px solid var(--line); border-bottom: 2px solid transparent;
+      padding: 12px 14px; font-size: 0.86rem; font-weight: 600; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 7px;
+    }
+    .tab:hover { color: var(--ink); background: var(--well); }
+    .tab[aria-selected="true"] { background: var(--card); color: var(--brand); border-bottom-color: var(--brand); font-weight: 700; }
+    .cnt { font-size: 0.76rem; color: var(--ink-3); background: var(--well); padding: 1px 7px; }
+    .tab[aria-selected="true"] .cnt { background: var(--brand-tint); color: var(--brand); }
+
+    .search-box {
+      display: flex; align-items: center; gap: 8px; padding: 0 14px;
+      flex: 1 1 240px; min-width: 220px; background: var(--card);
+      border-inline-start: 1px solid var(--line); color: var(--ink-3);
+    }
+    @media (max-width: 860px) {
+      .search-box { border-inline-start: 0; border-top: 1px solid var(--line); height: 46px; }
+    }
+    .search-box input {
+      width: 100%; border: 0; background: transparent; color: var(--ink);
+      font-size: 0.9rem; padding: 10px 0; outline: none;
+    }
+
+    /* Resource Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-inline-start: 1px solid var(--line);
+      background: var(--card);
+    }
+    @media (max-width: 980px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+
+    .item {
+      padding: 22px;
+      border-inline-end: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+      transition: background 0.16s var(--ease);
+    }
+    .item:hover { background: var(--card-alt); }
+    .item-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+    .item-title-wrap { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .ico {
+      width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center;
+      background: var(--brand-tint); color: var(--brand); border: 1px solid var(--brand-line); flex: 0 0 auto;
+    }
+    .ico.copper { background: var(--copper-tint); color: var(--copper); border-color: var(--line); }
+    .item-title { margin: 0; font-size: 1rem; font-weight: 800; color: var(--ink); word-break: break-word; }
+    .item-type { font-size: 0.72rem; font-weight: 700; color: var(--ink-3); background: var(--well); border: 1px solid var(--line); padding: 2px 8px; white-space: nowrap; }
+    .item-desc { margin: 0 0 8px; font-size: 0.9rem; color: var(--ink-2); line-height: 1.7; }
+    .item-en { margin: 0; font-size: 0.8rem; color: var(--ink-3); direction: ltr; text-align: left; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .tag { font-size: 0.74rem; color: var(--ink-2); background: var(--well); padding: 2px 8px; direction: ltr; }
+    .item-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 12px; border-top: 1px solid var(--line); }
+    .open-link { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; font-size: 0.86rem; font-weight: 700; color: var(--brand); }
+    .open-link:hover { color: var(--copper); }
+    .mini-copy {
+      background: transparent; color: var(--ink-3); border: 1px solid var(--line);
+      padding: 4px 10px; font-size: 0.78rem; font-weight: 600; cursor: pointer;
+    }
+    .mini-copy:hover { color: var(--ink); border-color: var(--line-strong); }
+    .empty { grid-column: 1 / -1; padding: 40px 24px; text-align: center; color: var(--ink-2); border-inline-end: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+    footer {
+      border-top: 1px solid var(--line);
+      background: var(--card-alt);
+      padding: 28px 0;
+      font-size: 0.88rem;
+      color: var(--ink-2);
+    }
+    .foot-in { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 16px; font-weight: 600; }
+    .foot-links a { text-decoration: none; color: var(--ink-2); }
+    .foot-links a:hover { color: var(--brand); }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 20 20"><path d="M9 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM13.5 13.5 17 17"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 20 20"><path d="M10 13.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM10 2.5v1.5M10 16v1.5M2.5 10H4M16 10h1.5M4.7 4.7l1 1M14.3 14.3l1 1M4.7 15.3l1-1M14.3 5.7l1-1"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 20 20"><path d="M16 12.2A6.5 6.5 0 0 1 7.8 4 6.5 6.5 0 1 0 16 12.2z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 20 20"><path d="M11.5 4.5h4V8.5M15.5 4.5 9.5 10.5M13.5 11.5v3.2a.8.8 0 0 1-.8.8H5.3a.8.8 0 0 1-.8-.8V7.3a.8.8 0 0 1 .8-.8h3.2"/></symbol>
+    <symbol id="i-text" viewBox="0 0 20 20"><path d="M4 5.5h12M10 5.5v10M7 15.5h6"/></symbol>
+    <symbol id="i-brain" viewBox="0 0 20 20"><path d="M10 4.2c-.9-1.3-3.4-1.4-4.3.2-1.7.1-2.6 1.9-1.8 3.3-1.2 1-1 3 .3 3.7-.3 1.7 1 3.1 2.6 2.9.6 1.6 2.6 1.9 3.2.4M10 4.2c.9-1.3 3.4-1.4 4.3.2 1.7.1 2.6 1.9 1.8 3.3 1.2 1 1 3-.3 3.7.3 1.7-1 3.1-2.6 2.9-.6 1.6-2.6 1.9-3.2.4M10 4.2v10.5"/></symbol>
+    <symbol id="i-db" viewBox="0 0 20 20"><path d="M10 3.5c3.6 0 6 1 6 2.3s-2.4 2.3-6 2.3-6-1-6-2.3S6.4 3.5 10 3.5zM4 5.8v8.4c0 1.3 2.4 2.3 6 2.3s6-1 6-2.3V5.8M4 10c0 1.3 2.4 2.3 6 2.3s6-1 6-2.3"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 20 20"><path d="M3 10h1.5M6 7v6M9 4.5v11M12 7.5v5M15 6v8M17.5 10H17"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 20 20"><path d="M12.6 3.4a4 4 0 0 0-4.9 5L3.5 12.6a1.6 1.6 0 0 0 2.3 2.3L10 10.7a4 4 0 0 0 5-4.9l-2.2 2.2-2-.5-.5-2z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 20 20"><path d="M4.5 4.8A1.8 1.8 0 0 1 6.3 3h9.2v11.5H6.3a1.8 1.8 0 0 0-1.8 1.8zM4.5 16.3A1.8 1.8 0 0 0 6.3 18h9.2"/></symbol>
+    <symbol id="i-code" viewBox="0 0 20 20"><path d="M7 6 3 10l4 4M13 6l4 4-4 4M11.2 4.5l-2.4 11"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 20 20"><path d="M10 2.8 16.5 6.5v7L10 17.2 3.5 13.5v-7zM3.5 6.5 10 10.2l6.5-3.7M10 10.2v7"/></symbol>
+    <symbol id="i-telegram" viewBox="0 0 20 20"><path d="M17.5 3.5 2.5 9.3l5.5 2 2 5.2 2.8-3.2 3.7 2.7zM8 11.3l9.5-7.8"/></symbol>
+    <symbol id="i-python" viewBox="0 0 20 20"><path d="M9.9 1.8H8.3C6.6 1.8 5.9 2.6 5.9 3.9V6H10.3V6.8H4.3C2.9 6.8 1.8 7.9 1.8 10C1.8 12.1 2.9 13.2 4.3 13.2H5.5V11.1C5.5 9.8 6.5 8.8 7.8 8.8H11.9C13.1 8.8 14.1 7.9 14.1 6.7V3.9C14.1 2.6 13.1 1.8 11.7 1.8Z" fill="#3776AB" stroke="none"/><path d="M9.9 1.8H8.3C6.6 1.8 5.9 2.6 5.9 3.9V6H10.3V6.8H4.3C2.9 6.8 1.8 7.9 1.8 10C1.8 12.1 2.9 13.2 4.3 13.2H5.5V11.1C5.5 9.8 6.5 8.8 7.8 8.8H11.9C13.1 8.8 14.1 7.9 14.1 6.7V3.9C14.1 2.6 13.1 1.8 11.7 1.8Z" fill="#F2BF2E" stroke="none" transform="rotate(180 10 10)"/></symbol>
+    <symbol id="i-iranrouter" viewBox="0 0 64 64"><rect width="64" height="64" fill="#27457f" stroke="none"/><g fill="#fff" stroke="none" transform="translate(32 32) scale(0.68) translate(-126.945 -47.235)"><path d="M94.45,29.03v7.31c0,6.42,4.8,11.72,11.01,12.48.51.08,1.04.11,1.57.11h23.13s0-7.93,0-7.93h-19.32c-2.92,0-5.29-2.32-5.38-5.22v-6.19c0-3.55,2.88-6.43,6.43-6.43h29.5s0-7.92,0-7.92h-33.15c-.96,0-1.89.1-2.79.28-6.28,1.29-11,6.85-11,13.51Z"/><path d="M141.44,15.24v28.07c0,3.33-1.59,6.45-4.27,8.42l-16.85,12.7-6.28-8.58,13.41-10.18c1.87-1.37,2.98-3.55,2.98-5.87V15.24h11.01Z"/><path d="M159.44,15.24v37.2c0,3.33-1.59,6.45-4.27,8.42l-24.25,18.37-6.36-8.55,16.51-12.55,2.39-1.8,1.19-.91s.08-.07.12-.1c2.31-1.98,3.66-4.87,3.66-7.94V15.24h11.01Z"/></g></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="topbar-in">
+      <a class="brand-logo" href="https://iranrouter.github.io/">
+        <img src="./favicon.svg" alt="ایران روتر">
+        <span>Awesome AI Iran</span>
+      </a>
+      <div class="nav-end">
+        <a class="nav-link hide-sm" href="https://iranrouter.github.io/">پرتال پروژه‌ها</a>
+        <a class="nav-link hide-sm" href="https://iranrouter.com/fa?utm_source=github-pages&amp;utm_medium=referral&amp;utm_campaign=evergreen-awesome-ai-iran&amp;utm_content=nav-site">سایت رسمی</a>
+        <a class="nav-link hide-sm" href="https://github.com/IranRouter/awesome-ai-iran">GitHub</a>
+        <button type="button" class="sq-btn" id="theme-toggle" aria-label="تغییر تم">
+          <svg class="i" id="theme-icon" aria-hidden="true"><use href="#i-moon"></use></svg>
+        </button>
+        <a class="btn-cta" href="https://github.com/IranRouter/awesome-ai-iran/issues/new?template=add-resource.yml">
+          <svg class="i" style="width:15px;height:15px" aria-hidden="true"><use href="#i-plus"></use></svg>
+          <span>پیشنهاد منبع</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <h1>منابع منتخب هوش مصنوعی در ایران</h1>
+          <p>فهرست <mark class="mark">راستی‌آزمایی‌شده و دوزبانه</mark> از کتابخانه‌های NLP فارسی، مدل‌های زبانی، دیتاست‌ها، ابزارهای صوت، فونت و منابع یادگیری — نگهداری‌شده با مشارکت جامعه توسط <a href="https://iranrouter.com/fa?utm_source=github-pages&amp;utm_medium=referral&amp;utm_campaign=evergreen-awesome-ai-iran&amp;utm_content=hero-fa">ایران روتر</a>.</p>
+          <div class="hero-actions">
+            <a class="btn-main" href="#directory">جست‌وجو در منابع</a>
+            <a class="btn-soft" href="https://github.com/IranRouter/awesome-ai-iran">مخزن در GitHub</a>
+          </div>
+        </div>
+        <dl class="summary-strip" aria-label="آمار فهرست">
+          <div class="sum-cell"><dt>منبع بررسی‌شده</dt><dd id="stat-total">—</dd></div>
+          <div class="sum-cell"><dt>دسته‌بندی تخصصی</dt><dd id="stat-cats">—</dd></div>
+          <div class="sum-cell"><dt>آخرین به‌روزرسانی</dt><dd id="stat-date" style="font-size:1.05rem;padding-top:6px;">—</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap" id="directory">
+    <div class="toolbar">
+      <div class="tabs" id="cat-tabs" role="tablist" aria-label="دسته‌بندی‌ها"></div>
+      <label class="search-box">
+        <svg class="i" aria-hidden="true"><use href="#i-search"></use></svg>
+        <input type="search" id="search-input" placeholder="جست‌وجو (مثلاً Hazm، Dorna، OCR، تلگرام)..." aria-label="جست‌وجو در منابع">
+      </label>
+    </div>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <footer>
+    <div class="wrap foot-in">
+      <span>تنها وب‌سایت رسمی برند ایران روتر <a href="https://iranrouter.com/fa?utm_source=github-pages&amp;utm_medium=referral&amp;utm_campaign=evergreen-awesome-ai-iran&amp;utm_content=footer-fa"><strong>iranrouter.com</strong></a> است.</span>
+      <div class="foot-links">
+        <a href="https://iranrouter.github.io/">پرتال پروژه‌ها</a>
+        <a href="https://iranrouter.github.io/ai-coding-setup/">ابزارهای کدنویسی</a>
+        <a href="https://github.com/IranRouter/telegram-ai-bot-template">ربات تلگرام</a>
+        <a href="https://github.com/IranRouter/examples">نمونه‌کدها</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var ICON_MAP = {
+        python: "i-python",
+        iranrouter: "i-iranrouter",
+        brain: "i-brain",
+        db: "i-db",
+        wave: "i-wave",
+        wrench: "i-wrench",
+        telegram: "i-telegram",
+        code: "i-code",
+        cube: "i-cube",
+        text: "i-text",
+        book: "i-book"
+      };
+
+      var TYPE_LABELS = {
+        library: "کتابخانه",
+        model: "مدل",
+        dataset: "دیتاست",
+        hub: "سازمان / هاب",
+        project: "پروژه",
+        service: "سرویس API",
+        data: "پایگاه داده",
+        resource: "منبع",
+        list: "فهرست",
+        guide: "آموزش"
+      };
+
+      var state = { data: null, cat: "all" };
+      var tabsEl = document.getElementById("cat-tabs");
+      var gridEl = document.getElementById("grid");
+      var searchEl = document.getElementById("search-input");
+      var themeBtn = document.getElementById("theme-toggle");
+      var themeIcon = document.getElementById("theme-icon");
+
+      function el(tag, cls, text) {
+        var n = document.createElement(tag);
+        if (cls) n.className = cls;
+        if (text !== undefined) n.textContent = text;
+        return n;
+      }
+
+      function icon(id, cls) {
+        var ns = "http://www.w3.org/2000/svg";
+        var svg = document.createElementNS(ns, "svg");
+        svg.setAttribute("class", cls || "i");
+        svg.setAttribute("aria-hidden", "true");
+        var use = document.createElementNS(ns, "use");
+        use.setAttribute("href", "#" + id);
+        svg.appendChild(use);
+        return svg;
+      }
+
+      function renderTabs() {
+        while (tabsEl.firstChild) tabsEl.removeChild(tabsEl.firstChild);
+        var resources = state.data.resources;
+        var allTab = el("button", "tab");
+        allTab.type = "button";
+        allTab.setAttribute("role", "tab");
+        allTab.setAttribute("aria-selected", state.cat === "all" ? "true" : "false");
+        allTab.appendChild(el("span", "", "همه"));
+        allTab.appendChild(el("span", "cnt", String(resources.length)));
+        allTab.addEventListener("click", function () { state.cat = "all"; renderTabs(); renderGrid(); });
+        tabsEl.appendChild(allTab);
+
+        state.data.categories.forEach(function (cat) {
+          var count = resources.filter(function (r) { return r.category === cat.id; }).length;
+          var btn = el("button", "tab");
+          btn.type = "button";
+          btn.setAttribute("role", "tab");
+          btn.setAttribute("aria-selected", state.cat === cat.id ? "true" : "false");
+          btn.appendChild(icon(cat.icon || "i-cube", "i"));
+          btn.appendChild(el("span", "", cat.title_fa.split(" (")[0]));
+          btn.appendChild(el("span", "cnt", String(count)));
+          btn.addEventListener("click", function () { state.cat = cat.id; renderTabs(); renderGrid(); });
+          tabsEl.appendChild(btn);
+        });
+      }
+
+      function renderGrid() {
+        while (gridEl.firstChild) gridEl.removeChild(gridEl.firstChild);
+        var q = (searchEl.value || "").trim().toLowerCase();
+        var items = state.data.resources.filter(function (r) {
+          if (state.cat !== "all" && r.category !== state.cat) return false;
+          if (!q) return true;
+          var hay = (r.name + " " + r.desc_fa + " " + r.desc_en + " " + r.tags.join(" ") + " " + r.type).toLowerCase();
+          return hay.indexOf(q) !== -1;
+        });
+
+        if (items.length === 0) {
+          gridEl.appendChild(el("div", "empty", "منبعی با این جست‌وجو پیدا نشد."));
+          return;
+        }
+
+        items.forEach(function (r) {
+          var card = el("article", "item");
+          var body = el("div");
+          var head = el("div", "item-head");
+          var tw = el("div", "item-title-wrap");
+          var icoClass = r.icon === "wrench" || r.icon === "telegram" ? "ico copper" : "ico";
+          var iw = el("span", icoClass);
+          iw.appendChild(icon(ICON_MAP[r.icon] || "i-cube", "i"));
+          tw.appendChild(iw);
+          tw.appendChild(el("h2", "item-title", r.name));
+          head.appendChild(tw);
+          head.appendChild(el("span", "item-type", TYPE_LABELS[r.type] || r.type));
+          body.appendChild(head);
+          body.appendChild(el("p", "item-desc", r.desc_fa));
+          body.appendChild(el("p", "item-en", r.desc_en));
+
+          var tagWrap = el("div", "tags");
+          r.tags.forEach(function (t) { tagWrap.appendChild(el("span", "tag", t)); });
+          body.appendChild(tagWrap);
+
+          var foot = el("div", "item-foot");
+          var link = el("a", "open-link");
+          link.href = r.url;
+          link.rel = "noopener noreferrer";
+          link.target = "_blank";
+          link.appendChild(el("span", "", "مشاهده منبع"));
+          link.appendChild(icon("i-ext", "i"));
+          foot.appendChild(link);
+
+          var cbtn = el("button", "mini-copy", "کپی لینک");
+          cbtn.type = "button";
+          cbtn.addEventListener("click", function () {
+            if (!navigator.clipboard) return;
+            navigator.clipboard.writeText(r.url).then(function () {
+              cbtn.textContent = "کپی شد";
+              setTimeout(function () { cbtn.textContent = "کپی لینک"; }, 1400);
+            });
+          });
+          foot.appendChild(cbtn);
+
+          card.appendChild(body);
+          card.appendChild(foot);
+          gridEl.appendChild(card);
+        });
+      }
+
+      function isDarkNow() {
+        var exp = document.documentElement.getAttribute("data-theme");
+        if (exp === "dark") return true;
+        if (exp === "light") return false;
+        return !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      }
+      function syncTheme() {
+        var use = themeIcon.querySelector("use");
+        if (use) use.setAttribute("href", isDarkNow() ? "#i-sun" : "#i-moon");
+      }
+      try {
+        var saved = localStorage.getItem("ir-theme");
+        if (saved === "dark" || saved === "light") document.documentElement.setAttribute("data-theme", saved);
+      } catch (e) {}
+      syncTheme();
+      themeBtn.addEventListener("click", function () {
+        var next = isDarkNow() ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        try { localStorage.setItem("ir-theme", next); } catch (e) {}
+        syncTheme();
+      });
+
+      searchEl.addEventListener("input", function () {
+        if (state.data) renderGrid();
+      });
+
+      fetch("./resources.json")
+        .then(function (resp) { return resp.json(); })
+        .then(function (data) {
+          state.data = data;
+          document.getElementById("stat-total").textContent = String(data.resources.length);
+          document.getElementById("stat-cats").textContent = String(data.categories.length);
+          document.getElementById("stat-date").textContent = data.updated_at || "—";
+          renderTabs();
+          renderGrid();
+        })
+        .catch(function () {
+          gridEl.appendChild(el("div", "empty", "خطا در بارگذاری فهرست منابع. لطفاً صفحه را تازه‌سازی کنید."));
+        });
+    })();
+  </script>
+</body>
+</html>
