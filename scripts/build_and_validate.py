@@ -162,7 +162,7 @@ def render_readme(data: dict[str, Any]) -> str:
         "",
         "فهرست جامع، ساختاریافته و راستی‌آزمایی‌شده از **کتابخانه‌ها، مدل‌های زبانی فارسی، دیتاست‌ها، ابزارهای گفتار، فونت و منابع یادگیری هوش مصنوعی در ایران**.",
         "",
-        f"- **جست‌وجو و مرور آنلاین:** [iranrouter.github.io/awesome-ai-iran](https://iranrouter.github.io/awesome-ai-iran/) (با فونت وزیرمتن و فیلتر دسته‌ای)",
+        "- **جست‌وجو و مرور آنلاین:** [iranrouter.github.io/awesome-ai-iran](https://iranrouter.github.io/awesome-ai-iran/) (با فونت وزیرمتن و فیلتر دسته‌ای)",
         f"- **منبع واحد داده:** [`data/resources.json`](data/resources.json) ({total} منبع بررسی‌شده — آخرین به‌روزرسانی: `{updated_at}`)",
         "- **پیشنهاد منبع جدید:** یک [Issue با فرم آماده](https://github.com/IranRouter/awesome-ai-iran/issues/new?template=add-resource.yml) باز کنید یا مستقیم Pull Request بفرستید.",
         "- این فهرست با همکاری جامعه متن‌باز و توسط [ایران روتر](https://iranrouter.com/fa?utm_source=github&utm_medium=referral&utm_campaign=evergreen-awesome-ai-iran&utm_content=readme-intro-fa) (`iranrouter.com`) نگهداری می‌شود.",
