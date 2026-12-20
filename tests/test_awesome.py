@@ -7,6 +7,7 @@ import re
 import sys
 import tempfile
 import unittest
+import urllib.request
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -85,6 +86,12 @@ class ValidationTests(unittest.TestCase):
         issues = bv.validate_catalog(data)
         self.assertTrue(any("HTTPS" in msg for msg in issues))
 
+    def test_redirect_handler_blocks_https_downgrade(self):
+        handler = bv.SafeRedirectHandler()
+        req = urllib.request.Request("https://github.com/IranRouter/awesome-ai-iran", method="HEAD")
+        with self.assertRaises(ValueError):
+            handler.redirect_request(req, None, 302, "Found", {}, "http://example.com/downgrade")
+
 
 class GenerationTests(unittest.TestCase):
     def test_render_readme_is_deterministic_and_bilingual(self):
@@ -132,6 +139,7 @@ class RepoIntegrityTests(unittest.TestCase):
         html_path = REPO_ROOT / "site" / "index.html"
         html = html_path.read_text(encoding="utf-8")
         self.assertIn("Content-Security-Policy", html)
+        self.assertIn("safeHttpsUrl", html)
         self.assertIn("Vazirmatn", html)
         self.assertIn("favicon.svg", html)
         self.assertIn("ایران روتر", html)

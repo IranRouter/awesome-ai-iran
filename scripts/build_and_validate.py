@@ -272,14 +272,26 @@ def sync_outputs(root: Path, check_only: bool = False) -> int:
     return 0
 
 
+class SafeRedirectHandler(urllib.request.HTTPRedirectHandler):
+    """Block HTTPS-to-HTTP downgrade redirects while checking resource links."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        old_scheme = urlparse(req.full_url).scheme.lower()
+        new_scheme = urlparse(newurl).scheme.lower()
+        if old_scheme == "https" and new_scheme != "https":
+            raise ValueError(f"Refusing insecure redirect from HTTPS to {new_scheme or 'unknown'}")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def _format_http_error_or_fetch(url: str, timeout: float) -> int:
+    opener = urllib.request.build_opener(SafeRedirectHandler())
     req = urllib.request.Request(
         url,
         method="HEAD",
         headers={"User-Agent": "awesome-ai-iran-link-checker/1.0"},
     )
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
+        with opener.open(req, timeout=timeout) as resp:
             return resp.status
     except urllib.error.HTTPError as exc:
         if exc.code not in {403, 405}:
@@ -290,7 +302,7 @@ def _format_http_error_or_fetch(url: str, timeout: float) -> int:
         headers={"User-Agent": "awesome-ai-iran-link-checker/1.0"},
     )
     try:
-        with urllib.request.urlopen(get_req, timeout=timeout) as resp:
+        with opener.open(get_req, timeout=timeout) as resp:
             return resp.status
     except urllib.error.HTTPError as get_exc:
         return get_exc.code

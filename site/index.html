@@ -253,6 +253,10 @@
       transition: background 0.16s var(--ease);
     }
     .item:hover { background: var(--card-alt); }
+    @media (min-width: 981px) {
+      .item:last-child:nth-child(3n + 1) { grid-column: 1 / -1; }
+      .item:last-child:nth-child(3n + 2) { grid-column: span 2; }
+    }
     .item-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
     .item-title-wrap { display: flex; align-items: center; gap: 10px; min-width: 0; }
     .ico {
@@ -455,6 +459,15 @@
         });
       }
 
+      function safeHttpsUrl(raw) {
+        try {
+          var parsed = new URL(raw);
+          return parsed.protocol === "https:" ? parsed.href : null;
+        } catch (e) {
+          return null;
+        }
+      }
+
       function renderGrid() {
         while (gridEl.firstChild) gridEl.removeChild(gridEl.firstChild);
         var q = (searchEl.value || "").trim().toLowerCase();
@@ -490,20 +503,24 @@
           r.tags.forEach(function (t) { tagWrap.appendChild(el("span", "tag", t)); });
           body.appendChild(tagWrap);
 
+          var safeUrl = safeHttpsUrl(r.url);
           var foot = el("div", "item-foot");
-          var link = el("a", "open-link");
-          link.href = r.url;
-          link.rel = "noopener noreferrer";
-          link.target = "_blank";
-          link.appendChild(el("span", "", "مشاهده منبع"));
-          link.appendChild(icon("i-ext", "i"));
-          foot.appendChild(link);
+          if (safeUrl) {
+            var link = el("a", "open-link");
+            link.href = safeUrl;
+            link.rel = "noopener noreferrer";
+            link.target = "_blank";
+            link.appendChild(el("span", "", "مشاهده منبع"));
+            link.appendChild(icon("i-ext", "i"));
+            foot.appendChild(link);
+          }
 
           var cbtn = el("button", "mini-copy", "کپی لینک");
           cbtn.type = "button";
+          cbtn.disabled = !safeUrl;
           cbtn.addEventListener("click", function () {
-            if (!navigator.clipboard) return;
-            navigator.clipboard.writeText(r.url).then(function () {
+            if (!safeUrl || !navigator.clipboard) return;
+            navigator.clipboard.writeText(safeUrl).then(function () {
               cbtn.textContent = "کپی شد";
               setTimeout(function () { cbtn.textContent = "کپی لینک"; }, 1400);
             });
