@@ -90,13 +90,14 @@
     *, *::before, *::after { box-sizing: border-box; }
     ::selection { background: var(--brand-tint); color: var(--brand-strong); }
 
-    body {
+    html, body {
       margin: 0;
       font-family: "Vazirmatn", -apple-system, BlinkMacSystemFont, Tahoma, sans-serif;
       background: var(--paper);
       color: var(--ink);
       line-height: 1.75;
       font-feature-settings: "tnum" 1;
+      overflow-x: clip;
     }
 
     button, input, select { font-family: inherit; }
@@ -127,22 +128,23 @@
       max-width: 1200px;
       margin: 0 auto;
       padding: 0 24px;
-      height: 66px;
+      min-height: 66px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 12px;
     }
-    .brand-logo { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 800; font-size: 0.98rem; }
+    .brand-logo { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 800; font-size: 0.98rem; white-space: nowrap; flex: 0 0 auto; }
     .brand-logo img { width: 28px; height: 28px; display: block; }
-    .nav-end { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .nav-link { color: var(--ink-2); text-decoration: none; font-size: 0.88rem; font-weight: 600; padding: 0 10px; }
+    .nav-end { display: flex; align-items: center; gap: 8px; flex-wrap: nowrap; flex: 0 0 auto; }
+    .nav-link { color: var(--ink-2); text-decoration: none; font-size: 0.88rem; font-weight: 600; padding: 0 10px; white-space: nowrap; }
     .nav-link:hover { color: var(--brand); }
     .sq-btn {
       width: 38px; height: 38px;
       display: inline-flex; align-items: center; justify-content: center;
       background: var(--card); color: var(--ink-2);
       border: 1px solid var(--line-strong); cursor: pointer;
+      flex: 0 0 auto;
     }
     .sq-btn:hover { color: var(--ink); border-color: var(--ink); background: var(--well); }
     .btn-cta {
@@ -150,10 +152,18 @@
       display: inline-flex; align-items: center; gap: 6px;
       background: var(--copper); color: #fff;
       text-decoration: none; font-size: 0.86rem; font-weight: 700;
+      white-space: nowrap; flex: 0 0 auto;
     }
     .btn-cta:hover { background: var(--copper-hover); }
 
-    @media (max-width: 640px) { .nav-link.hide-sm { display: none; } }
+    @media (max-width: 640px) {
+      .wrap { padding: 0 16px; }
+      .topbar-in { padding: 0 14px; min-height: 60px; }
+      .brand-logo { font-size: 0.9rem; gap: 8px; }
+      .brand-logo img { width: 24px; height: 24px; }
+      .btn-cta { padding: 0 11px; font-size: 0.82rem; }
+      .nav-link.hide-sm { display: none; }
+    }
 
     /* Hero */
     .hero {
@@ -198,10 +208,17 @@
       padding: 18px 16px;
       border-inline-end: 1px solid var(--line);
       display: flex; flex-direction: column-reverse; gap: 2px;
+      min-width: 0;
     }
     .sum-cell:last-child { border-inline-end: 0; }
     .sum-cell dt { font-size: 0.8rem; color: var(--ink-3); }
-    .sum-cell dd { margin: 0; font-size: 1.5rem; font-weight: 800; color: var(--brand); }
+    .sum-cell dd { margin: 0; font-size: 1.5rem; font-weight: 800; color: var(--brand); white-space: nowrap; }
+    @media (max-width: 520px) {
+      .summary-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sum-cell { padding: 14px 12px; }
+      .sum-cell:nth-child(2) { border-inline-end: 0; }
+      .sum-cell:last-child { grid-column: 1 / -1; border-inline-end: 0; border-top: 1px solid var(--line); }
+    }
 
     /* Toolbar */
     main { padding: 36px 0 64px; }
@@ -215,6 +232,16 @@
       border: 0; border-inline-end: 1px solid var(--line); border-bottom: 2px solid transparent;
       padding: 12px 14px; font-size: 0.86rem; font-weight: 600; cursor: pointer;
       display: inline-flex; align-items: center; gap: 7px;
+      white-space: nowrap;
+    }
+    @media (max-width: 640px) {
+      .tabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        width: 100%;
+      }
+      .tab { flex: 0 0 auto; padding: 11px 12px; }
     }
     .tab:hover { color: var(--ink); background: var(--well); }
     .tab[aria-selected="true"] { background: var(--card); color: var(--brand); border-bottom-color: var(--brand); font-weight: 700; }
